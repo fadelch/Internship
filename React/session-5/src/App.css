@@ -1,0 +1,20 @@
+.dv1 {
+  text-align: center;
+  background-color: red;
+}
+.h1 {
+  color: blue;
+  font-size: 24px;
+}
+.p1 {
+  color: white;
+}
+body {
+  background-color: blue;
+}
+.style1 {
+  background-color: yellow;
+}
+.style2 {
+  background-color: green;
+}
