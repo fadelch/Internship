@@ -61,15 +61,15 @@ const reduce = (state, action) => {
 function App() {
   const [x, setX] = useState({});
   const [id, setId] = useState("");
-  // useEffect(() => {
-  //   axios
-  //     .get(`https://jsonplaceholder.typicode.com/posts/${id}`)
-  //     .then((res) => setX(res.data))
-  //     .catch((err) => console.log("error"));
-  // }, [id]);
   useEffect(() => {
     axios
-      .get(`https://jsonplaceholder.typicode.com/posts/10`)
+      .get(`https://jsonplaceholder.typicode.com/posts/${id}`)
+      .then((res) => setX(res.data))
+      .catch((err) => console.log("error"));
+  }, [id]);
+  useEffect(() => {
+    axios
+      .get(`https://jsonplaceholder.typicode.com/posts/1`)
       .then((res) => {
         dispatch2({ type: "Success", payload: res.data });
       })
