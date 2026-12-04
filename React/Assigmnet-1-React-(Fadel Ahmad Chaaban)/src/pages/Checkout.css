@@ -1,0 +1,136 @@
+.checkout-page {
+  width: 92%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+.checkout-page h1 {
+  margin-bottom: 25px;
+}
+
+.checkout-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 25px;
+  align-items: start;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.checkout-form h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.checkout-form label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 15px;
+  margin-bottom: 20px;
+  outline: none;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+  border-color: #f2a640;
+}
+
+.checkout-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.checkout-form .shop-btn {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+.order-success {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 60px 25px;
+  text-align: center;
+}
+
+.order-success h2 {
+  color: #29834a;
+}
+
+@media (max-width: 900px) {
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .checkout-form {
+    padding: 20px;
+  }
+}
+.checkout-page .cart-total {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+.checkout-page .cart-total h2 {
+  font-size: 23px;
+  font-weight: bold;
+  margin: 0 0 25px;
+}
+
+.checkout-page .summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 18px 0;
+  font-size: 16px;
+}
+
+.checkout-page .summary-row span {
+  color: #666;
+}
+
+.checkout-page .summary-row strong {
+  color: #20252d;
+}
+
+.checkout-page .cart-total hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 22px 0;
+}
+
+.checkout-page .final-total {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.checkout-page .final-total span {
+  color: #20252d;
+}
+
+.checkout-page .final-total strong {
+  color: #b97015;
+}

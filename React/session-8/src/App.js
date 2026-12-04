@@ -23,8 +23,8 @@ function App() {
         </Routes>
         {/* <Routes>
 
-        <Route path="/student" element={<Student />}></Route>
-        </Routes>  we only use one route*/}
+<Route path="/student" element={<Student />}></Route>
+</Routes>  we only use one route*/}
       </Router>
     </>
   );
