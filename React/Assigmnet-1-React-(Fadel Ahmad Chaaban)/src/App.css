@@ -1,0 +1,29 @@
+main {
+  flex: 1;
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 0;
+}
+
+@media (max-width: 768px) {
+  main {
+    width: 92%;
+  }
+}
+.shop-btn {
+  display: inline-block;
+  background-color: #f2a640;
+  color: #20252d;
+  font-weight: bold;
+  padding: 14px 25px;
+  border-radius: 4px;
+  margin-top: 10px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.shop-btn:hover {
+  background-color: #df9430;
+}

@@ -1,0 +1,75 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+header {
+  background-color: #20252d;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+}
+
+header h2 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+header h2 span {
+  color: #f2a640;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  font-size: 17px;
+}
+
+nav a:hover {
+  color: #f2a640;
+}
+
+nav a.active {
+  color: #f2a640;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cart-count {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2a640;
+  color: #20252d;
+  min-width: 25px;
+  height: 25px;
+  padding: 0 6px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: bold;
+}
